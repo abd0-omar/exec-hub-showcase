@@ -13,7 +13,7 @@
 [![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
 
 > [!NOTE]
-> **Portfolio & IP Notice:** This private repository showcases my full-stack engineering contributions to **Exec Hub (PSCS Command Center)** during my time at **eSpace Technologies** (July – September 2026). To respect proprietary ownership, **no production source code, environment secrets, or company database records are included**. All screenshots and the product launch video use **100% fictional placeholder names and metrics**.
+> **Portfolio & IP Notice:** This public documentation showcase highlights my full-stack engineering contributions to **Exec Hub (PSCS Command Center)** during my time at **eSpace Technologies** (July – September 2026). To respect proprietary ownership, **no production source code, environment secrets, or company database records are included**. All screenshots and the product launch video use **100% fictional placeholder names and metrics**.
 
 ---
 
@@ -45,7 +45,7 @@ Previously, the PSCS team manually compiled monthly utilization reports from Jir
 
 ## 🚀 My Role & Engineering Contributions
 
-**Role:** Full-Stack Developer — [Abdelrahman Omar](https://github.com/abd0-omar)  
+**Role:** Fullstack Engineer Intern — [Abdelrahman Omar](https://github.com/abd0-omar)  
 **Timeline:** July – September 2026 · **Scope:** End-to-end ownership across both `exec_hub_backend` (Rails 8.1 API) and `exec-hub-frontend` (Next.js 16 App Router), contributing across architecture, UI design-system foundations, executive visualizations, authentication/session APIs, ActiveAdmin operations tooling, timesheet compliance services, and CI/security hardening.
 
 ### Key Highlights
@@ -147,7 +147,7 @@ exec-hub-showcase/
 
 | Name | Role |
 | :--- | :--- |
-| [Abdelrahman Omar](https://github.com/abd0-omar) | Full Stack Developer |
+| [Abdelrahman Omar](https://github.com/abd0-omar) | Fullstack Engineer Intern |
 | [Shaymaa Samak](https://github.com/SSamakk) | Full Stack Developer |
 | [Omar Gaber](https://github.com/OmarMGaber) | Full Stack Developer |
 | [Ahmed Elmasry](https://github.com/ahmed-elmasryy) | Full Stack Developer |
@@ -162,4 +162,4 @@ Developed under the mentorship and guidance of [Eng. Ahmed Yassen](https://githu
 ## 📄 Ownership & Confidentiality
 
 Copyright © 2026 **eSpace Technologies**. All rights reserved.  
-The production Exec Hub platform is internal proprietary software owned by eSpace Technologies. This repository is a **private portfolio documentation and media showcase** containing no proprietary source code or real operational data.
+The production Exec Hub platform is internal proprietary software owned by eSpace Technologies. This repository is a **public portfolio documentation and media showcase** containing no proprietary source code or real operational data.
