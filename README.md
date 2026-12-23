@@ -19,9 +19,9 @@
 
 ## 🎬 Product Launch Video & UI Walkthrough
 
-Click the preview below to view the **20-second `1920×1080` product showcase video** ([`media/brag.mp4`](./media/brag.mp4)):
+![Exec Hub Product Walkthrough](./media/exec-hub-demo.gif)
 
-[![Watch Exec Hub Product Launch Video](./media/brag-poster.jpg)](./media/brag.mp4)
+> Want full `1080p` quality with music and sound effects? Watch or download **[`media/brag.mp4`](./media/brag.mp4)** (`20s · 30fps`).
 
 | Command Center Intro | Team Utilization Drilldown |
 | :---: | :---: |
@@ -132,7 +132,8 @@ exec-hub-showcase/
 │   ├── my-contributions.md       # Detailed breakdown of my full-stack ownership & engineering impact
 │   └── architecture.md           # System diagrams, AI async flow, Airbyte ETL, RBAC, and API contract
 └── media/
-    ├── brag.mp4                  # 20s 1080p product launch video (fictional placeholder data)
+    ├── exec-hub-demo.gif         # Inline README animated walkthrough (fictional placeholder data)
+    ├── brag.mp4                  # 20s 1080p product launch video with audio (fictional placeholder data)
     ├── brag-poster.jpg           # High-res Executive Summary poster frame
     ├── scene-hook.jpg            # Command Center title & brand reveal
     ├── scene-utilization.jpg     # Team Utilization expanded member drilldown
