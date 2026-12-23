@@ -21,7 +21,7 @@
 
 ![Exec Hub Product Walkthrough](./media/exec-hub-demo.gif)
 
-> Want full `1080p` quality with music and sound effects? Watch or download **[`media/brag.mp4`](./media/brag.mp4)** (`20s · 30fps`).
+> Want full `1080p` quality with music and sound effects? **[Watch the 20s launch video inline on talga.dev](https://talga.dev/projects/exec-hub/)** (or download [`media/brag.mp4`](./media/brag.mp4)).
 
 | Command Center Intro | Team Utilization Drilldown |
 | :---: | :---: |
