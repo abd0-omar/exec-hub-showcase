@@ -1,7 +1,7 @@
 # My Engineering Contributions — Exec Hub (eSpace Technologies)
 
 **Author:** [Abdelrahman Omar](https://github.com/abd0-omar)  
-**Role:** Full-Stack Developer (Rails 8.1 API + Next.js 16 / TypeScript)  
+**Role:** Fullstack Engineer Intern (Rails 8.1 API + Next.js 16 / TypeScript)  
 **Engagement Window:** July 22, 2026 – September 7, 2026  
 
 This document details the features, architecture decisions, and engineering hardening I owned across both the **Rails 8.1 backend** (`exec_hub_backend`) and the **Next.js 16 frontend** (`exec-hub-frontend`) while building **Exec Hub (PSCS Command Center)** at eSpace.
